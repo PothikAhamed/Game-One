@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body>
+
+    <div class="p-25">
+        <div class="max-w-330 m-auto">
+            <div class="w-125 h-100 bg-white shadow-2xl rounded-2xl mx-auto py-10 px-15" id="divone" >
+                <h1 class="text-2xl text-center text-black font-bold" >Wanna Play game?</h1>
+                <input type="text" id="inputone" placeholder="What is your name" class="w-full h-13 mt-10 mb-10 p-5 font-medium placeholder:text-[20px] rounded-[50px] border-2 border-gray-300 focus:outline-none " />
+                <button id="buttonone" class="w-[200px] h-[35px] ml-[80px] bg-[#7041D3] text-white font-medium rounded-[50px] hover:bg-[#5a34a8] focus:outline-none">Start Game</button>
+                <div class="mt-10 hidden" id="errorone">
+                    <h2 class="text-center text-white py-3 bg-red-500 font-bold rounded-lg">Name Is Missing</h2>
+                </div>
+            </div>
+<!-- ---------------------------------------------------------------------------------------------------------------------- -->
+             <div class="w-125 h-100 bg-white shadow-2xl rounded-2xl mx-auto py-10 px-15 hidden" id="divtwo" >
+                <h1 class="text-2xl text-center text-black font-bold" id="textone" >Player-1</h1>
+                <input type="text" id="inputtwo" placeholder="Please input the number" class="w-full h-13 mt-10 mb-10 p-5 font-medium placeholder:text-[20px] rounded-[50px] border-2 border-gray-300 focus:outline-none " />
+                <button id="buttontwo" class="w-[200px] h-[35px] ml-[80px] bg-[#7041D3] text-white font-medium rounded-[50px] hover:bg-[#5a34a8] focus:outline-none">Let's Play Game</button>
+                <div class="mt-10 hidden" id="errortwo">
+                    <h2 class="text-center text-white py-3 bg-red-500 font-bold rounded-lg">Please give a number</h2>
+                </div>
+            </div>
+<!-- ---------------------------------------------------------------------------------------------------------------------- -->
+             <div class="w-125 h-100 bg-white shadow-2xl rounded-2xl mx-auto py-10 px-15 hidden" id="divthree" >
+                <h1 class="text-2xl text-center text-black font-bold" >Player-2</h1>
+                <input type="text" id="inputthree" placeholder="What is your name" class="w-full h-13 mt-10 mb-10 p-5 font-medium placeholder:text-[20px] rounded-[50px] border-2 border-gray-300 focus:outline-none " />
+                <button id="buttonthree" class="w-[200px] h-[35px] ml-[80px] bg-[#7041D3] text-white font-medium rounded-[50px] hover:bg-[#5a34a8] focus:outline-none">Start Game</button>
+                <div class="mt-10 hidden" id="errorthree">
+                    <h2 class="text-center text-white py-3 bg-red-500 font-bold rounded-lg">Name Is Missing</h2>
+                </div>
+            </div>
+<!-- ---------------------------------------------------------------------------------------------------------------------- -->
+             <div class="w-125 h-100 bg-white shadow-2xl rounded-2xl mx-auto py-10 px-15 hidden" id="divfour" >
+                <h1 class="text-2xl text-center text-black font-bold" id="texttwo" >Player-2</h1>
+                <input type="text" id="inputfour" placeholder="Please input the number" class="w-full h-13 mt-10 mb-10 p-5 font-medium placeholder:text-[20px] rounded-[50px] border-2 border-gray-300 focus:outline-none " />
+                <button id="buttonfour" class="w-[200px] h-[35px] ml-[80px] bg-[#7041D3] text-white font-medium rounded-[50px] hover:bg-[#5a34a8] focus:outline-none">Guss The Number</button>
+                <div class="mt-10 hidden" id="errorfour">
+                    <h2 class="text-center text-white py-3 bg-red-500 font-bold rounded-lg">Please give a number</h2>
+                </div>
+            </div>
+<!-- ---------------------------------------------------------------------------------------------------------------------- -->
+            <div id="resultPage" class="w-125 h-100 bg-white shadow-2xl rounded-2xl mx-auto py-10 px-15 hidden ">
+        <h2 id="winnerText" class="text-3xl text-center mt-[100px] text-black font-bold">Congratulation!</h2>
+        <h2 id="winnerText" class="text-2xl text-center mt-[10px] text-black font-bold">You are win</h2>
+    </div>
+
+        </div>
+    </div>
+    
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
